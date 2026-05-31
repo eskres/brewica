@@ -80,7 +80,7 @@ jobs:
       - name: Extract metadata for web
         if: github.ref == 'refs/heads/main'
         id: meta-web
-        uses: docker/metadata-action@deaa0dee567db6b95038c14152b037af85a8fe3b
+        uses: docker/metadata-action@3caf19fbe3db1a1a6a8bdce189e09ac0ed35d513
         with:
           images: ${{ env.REGISTRY }}/${{ github.repository_owner }}/brewica-web
 
@@ -97,7 +97,7 @@ jobs:
       - name: Extract metadata for api
         if: github.ref == 'refs/heads/main'
         id: meta-api
-        uses: docker/metadata-action@deaa0dee567db6b95038c14152b037af85a8fe3b
+        uses: docker/metadata-action@3caf19fbe3db1a1a6a8bdce189e09ac0ed35d513
         with:
           images: ${{ env.REGISTRY }}/${{ github.repository_owner }}/brewica-api
 
